@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+_hf_out/
+.venv/
+env/
+# Large raw data — download instructions in README
+data/*.csv
+# Fine-tuned transformer artifacts (too large for git)
+models/distilbert-sentiment/

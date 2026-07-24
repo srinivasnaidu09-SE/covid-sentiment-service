@@ -1,0 +1,11 @@
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+# json.dump(..., open(path,'w')) one-liners in scripts are acceptable here
+ignore = ["SIM115"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

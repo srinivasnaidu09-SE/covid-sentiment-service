@@ -1,0 +1,10 @@
+data/
+notebooks/
+tests/
+*.ipynb
+__pycache__/
+*.pyc
+.git/
+.github/
+_hf_out/
+models/distilbert-sentiment/
