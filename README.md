@@ -31,7 +31,7 @@ framing instead of over-engineering the model — is the point of the project.
 |-------|:-------:|:--------:|:--------:|
 | TF-IDF + Logistic Regression (original framing) | 5 | ~0.45 | ~0.42 |
 | **TF-IDF + Logistic Regression (tuned)** | **3** | **0.78** | **0.75** |
-| DistilBERT (fine-tuned) | 3 | _run on GPU — see below_ | |
+| DistilBERT (fine-tuned) | 3 | **0.90** | **0.88** |
 
 Measured on the held-out `Corona_NLP_test` split (3,796 tweets after cleaning).
 Per-class: Negative and Positive reach ~0.80 F1; **Neutral** is the hard class
